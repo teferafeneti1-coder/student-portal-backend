@@ -31,7 +31,7 @@ debugpy==1.8.22
 defusedxml==0.7.1
 demucs==4.1.0
 dill==0.4.1
-dlib==20.0.1
+dlib-bin==20.0.1.post1
 einops==0.8.2
 evaluate==0.4.6
 executing==2.2.1
